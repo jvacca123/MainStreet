@@ -1,0 +1,14 @@
+{
+  "venue": "https://resy.com/cities/new-york-ny/venues/your-restaurant",
+  "partySize": 2,
+  "date": "2027-01-20",
+  "earliest": "18:00",
+  "latest": "21:00",
+  "ideal": "19:30",
+  "tableTypes": [],
+  "dropAt": "2027-01-06T10:00:00",
+  "dropTimezone": "America/New_York",
+  "allowCardOnFile": false,
+  "windowSeconds": 30,
+  "pollMs": 250
+}
